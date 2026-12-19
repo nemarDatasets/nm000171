@@ -22,10 +22,11 @@
 	},
 	"Description": "Event annotations for imagery task (feet, right_hand).",
 	"StimulusPresentation": {
-		"SoftwareName": "BCI2000",
+		"SoftwareName": "tools4BCI Signal Server, MATLAB/SIMULINK",
 		"StimulusType": "bar_graph",
 		"StimulusModalities": [
-			"visual"
+			"visual",
+			"auditory"
 		],
 		"PrimaryModality": "visual",
 		"Environment": "laboratory"
