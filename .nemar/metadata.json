@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "BNCI 2014-002 Motor Imagery dataset",
-  "description": "EEG recordings from 14 healthy participants performing two-class motor imagery (right hand versus feet) in a cue-guided Graz-BCI paradigm with continuous visual feedback. Each participant completed a single session of 8 runs and 160 trials, recorded at 512 Hz from 15 Laplacian-derived EEG channels. The dataset supports benchmarking of classifiers such as random forests and shrinkage LDA for sensorimotor rhythm brain-computer interfaces.",
-  "methods_description": "EEG was recorded with g.USBamp amplifiers and active Ag/AgCl electrodes (g.LADYbird cap) at 512 Hz, referenced to the left mastoid and grounded at the right mastoid, using BCI2000. Data were online filtered with 8th-order Butterworth band-pass filters. Each session comprised recording, training and feedback phases with 80 trials each of right-hand and feet motor imagery, 5 s per trial.",
+  "description": "This dataset contains EEG recordings from 14 healthy participants performing a two-class motor imagery task (right hand versus feet) in a cue-guided Graz-BCI paradigm. Data were recorded from 15 EEG channels at 512 Hz, with 160 trials per subject in a single session with continuous visual feedback. It is distributed in BIDS format via MOABB and supports benchmarking of classifiers such as random forests and shrinkage LDA for sensorimotor rhythm brain-computer interfaces.",
+  "methods_description": "EEG was recorded with g.USBamp amplifiers and active Ag/AgCl electrodes (g.LADYbird cap) using BCI2000, referenced to the left mastoid and grounded at the right mastoid. Signals were sampled at 512 Hz and online filtered with 8th-order Butterworth band-pass filters. Each subject completed a single session of 8 runs totaling 160 trials (80 per class: right hand, feet), with a 5 s imagery period per trial.",
   "license": "CC-BY-ND-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,17 +17,10 @@
       "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Graz BCI"
-    },
-    {
       "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interfaces"
     },
     {
       "term": "sensorimotor rhythms"
@@ -36,10 +29,18 @@
       "term": "random forests"
     },
     {
+      "term": "linear discriminant analysis"
+    },
+    {
       "term": "machine learning"
     },
     {
-      "term": "regularized linear discriminant analysis"
+      "term": "Graz-BCI"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -97,17 +98,19 @@
     "eeg"
   ],
   "sizes": [
-    "1.37 GB (143 files)"
+    "2.08 GB (367 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".html",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "79202a865edbf8caddcee1ec0be791405cecdf44d51cfc02d1899c425daec4e1"
+  "source_hash": "f4917d2eecda3e1d590b2ed7cdd888bfe48e3ac8cf76c8ecba0cee365d48e383"
 }
