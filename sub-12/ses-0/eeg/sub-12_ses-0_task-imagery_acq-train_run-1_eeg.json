@@ -5,7 +5,7 @@
     "SamplingFrequency": 512.0,
     "SoftwareFilters": {
         "preprocessing_steps": {
-            "Description": "bandpass filtering"
+            "Description": "bandpass filtering, notch filtering"
         }
     },
     "RecordingDuration": 220.998046875,
@@ -17,24 +17,32 @@
     "EOGChannelCount": 0,
     "ECGChannelCount": 0,
     "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
     "TriggerChannelCount": 0,
     "ManufacturersModelName": "g.USBamp",
-    "SoftwareVersions": "BCI2000",
+    "SoftwareVersions": "tools4BCI Signal Server, MATLAB/SIMULINK",
     "CapManufacturer": "Guger Technologies OG",
     "CapManufacturersModelName": "g.LADYbird",
     "HardwareFilters": {
-        "HardwareFilter": {
-            "Description": "8th order Butterworth band-pass filters"
+        "Bandpass": {
+            "LowCutoffFrequency": 0.1,
+            "HighCutoffFrequency": 200.0,
+            "Type": "Butterworth",
+            "Order": 8
+        },
+        "Notch": {
+            "CutoffFrequency": [
+                50.0
+            ]
         }
     },
-    "TaskDescription": "Two-class motor imagery: right hand and feet. Cue-guided Graz-BCI training paradigm with recording, training, and feedback within a single session. Trial duration: 5.0s, imagery: 5.0s.",
+    "TaskDescription": "Two-class motor imagery: right hand and feet. Cue-guided Graz-BCI training paradigm with recording, training, and feedback within a single session. Trial duration: 5.0s, cue: 1.0s, imagery: 5.0s.",
     "Instructions": "n/a",
     "CogAtlasID": "https://www.cognitiveatlas.org/task/id/trm_4c8a834779883/",
     "InstitutionName": "Graz University of Technology",
-    "InstitutionAddress": "Austria",
+    "InstitutionAddress": "AT",
     "InstitutionalDepartmentName": "Institute for Knowledge Discovery, Laboratory of Brain-Computer Interfaces",
     "SubjectArtefactDescription": "n/a",
     "DeviceSerialNumber": "n/a",
-    "Description": "EEG recording.",
-    "MISCChannelCount": 0
+    "Description": "EEG recording."
 }
